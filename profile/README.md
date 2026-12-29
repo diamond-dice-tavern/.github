@@ -20,9 +20,9 @@
 
 ## Who we are
 
-We are a small group of friends who play together in Foundry, and over time we built what we wished came in the box: painted battle maps with the walls, doors and lights already done, animated tokens for the people and monsters we meet, and tools that take the busywork out of game night.
+We are a group of friends running a biweekly D&D campaign in Foundry. Our sessions kept spilling over into side adventures, and those side adventures kept needing new content: painted battle maps with the walls, doors and lights already done, animated tokens for the people and monsters we meet, and tools that take the busywork out of game night.
 
-Now we package that work so other game masters can open a published adventure and start playing the same evening.
+Now we're sharing that work with the community, so other game masters can open an adventure and start playing the same evening.
 
 ## What we're building
 
@@ -36,7 +36,8 @@ Now we package that work so other game masters can open a published adventure an
 | Pack | Adventure | Status |
 |---|---|---|
 | [**DDT-LMoP**](https://github.com/diamond-dice-tavern/DDT-LMoP) | *Lost Mine of Phandelver* | ![release](https://img.shields.io/github/v/release/diamond-dice-tavern/DDT-LMoP?label=early_access&color=c9a227) |
-| More to come | Further published adventures | In the workshop |
+| More to come | Further official adventures, always free | In the workshop |
+| Later | Original one-shots from our own campaign | Planned (premium) |
 
 <p align="center">
   <img src="sildar-hallwinter.webp" alt="An animated token of a veteran knight" width="96">
@@ -47,7 +48,8 @@ Now we package that work so other game masters can open a published adventure an
 
 ## What we hold ourselves to
 
-- **Free, always.** Every pack is free to download, with no account or paywall.
+- **Official adventures are free, always.** Our packs for Wizards of the Coast adventures are free to download, with no account or paywall, and follow the Fan Content Policy.
+- **Our own stories, later.** We plan to publish original adventures from our campaign as premium content. Those are our own work, separate from the free packs.
 - **The book is the script.** You bring your own copy of the adventure. We ship no book text, no official maps and no stat blocks we don't have the right to share.
 - **Our own work.** Our maps are drawn from our own floor plans, and our tokens and notes are made for our packs.
 - **Your table wins.** Your own or official actors always take priority over ours, and nothing we do overwrites your campaign's characters.
